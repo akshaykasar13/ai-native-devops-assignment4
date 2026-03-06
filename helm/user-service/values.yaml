@@ -1,0 +1,16 @@
+replicaCount: 1
+
+image:
+  repository: ak1312/user-service
+  tag: v9
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8000
+
+resources: {}
+
+env:
+  - name: JWT_SECRET
+    value: "supersecretkey"

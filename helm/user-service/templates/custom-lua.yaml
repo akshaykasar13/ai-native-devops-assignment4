@@ -1,0 +1,11 @@
+apiVersion: configuration.konghq.com/v1
+kind: KongPlugin
+metadata:
+  name: custom-lua-plugin
+  namespace: api-platform
+plugin: pre-function
+config:
+  access:
+    - |
+      kong.log.notice("Custom Lua logic executed")
+      kong.response.set_header("X-Custom-Header", "DevOps-Assignment")

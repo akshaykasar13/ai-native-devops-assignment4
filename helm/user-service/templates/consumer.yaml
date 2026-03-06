@@ -1,0 +1,10 @@
+apiVersion: configuration.konghq.com/v1
+kind: KongConsumer
+metadata:
+  name: test-consumer
+  namespace: api-platform
+  annotations:
+    kubernetes.io/ingress.class: kong
+username: test-consumer
+credentials:
+  - test-consumer-jwt

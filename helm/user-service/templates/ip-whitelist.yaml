@@ -1,0 +1,9 @@
+apiVersion: configuration.konghq.com/v1
+kind: KongPlugin
+metadata:
+  name: ip-whitelist
+  namespace: api-platform
+plugin: ip-restriction
+config:
+   allow:
+    - 0.0.0.0/0
